@@ -1,0 +1,17 @@
+﻿{
+    "directories":  {
+                        "output":  "release"
+                    },
+    "files":  [
+                  "dist/**/*",
+                  "electron/**/*"
+              ],
+    "productName":  "小说AI助手",
+    "win":  {
+                "target":  "portable"
+            },
+    "appId":  "com.novel-ai.assistant",
+    "portable":  {
+                     "unpackDirName":  "小说AI助手"
+                 }
+}
